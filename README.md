@@ -1,16 +1,21 @@
-## Hi there 👋
+# Samir Bayramzada
 
-<!--
-**smrb900/smrb900** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**M.S. student in Materials Science & Engineering | University of Washington**
 
-Here are some ideas to get you started:
+I explore how computational modeling, data science and machine learning can be used to understand materials and solve engineering problems. My interests include semiconductor manufacturing, electronic materials, photonics and energy storage.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical focus
+
+| Area | Methods and tools |
+| --- | --- |
+| Computational materials | Density functional theory (DFT), Quantum ESPRESSO, VESTA |
+| Data science & ML | Python, NumPy, pandas, scikit-learn, Jupyter, computer vision |
+| Scientific computing | Linux, Slurm, high-performance computing, reproducible workflows |
+| Engineering | Semiconductor materials, thin films, battery systems, materials characterization |
+
+## Portfolio
+
+I am building a collection of reproducible, independently documented engineering projects covering electronic structure analysis, materials informatics, computer vision and battery modeling.
+
+The repositories use original demonstrations or shareable project material rather than confidential research, restricted datasets, or course assignment solutions.
+
